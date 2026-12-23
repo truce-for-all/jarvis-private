@@ -5,9 +5,16 @@ A voice assistant that runs entirely on your own computer, with the internet off
 It keeps notes, to-dos, timers and reminders, does exact sums, reads your files, opens apps, remembers what you tell it, and has six personalities plus any you write. macOS blocks its network access completely, and the app shows whether that block is really on.
 
 ## Set it up with your AI
-1. Download this project.
-2. Open a coding AI that can run commands, such as Claude Code, in the project's folder.
-3. Say: **"Read AGENTS.md and set this up for me."**
+Paste this into an AI that can run commands on your computer, such as Claude Code:
+
+```
+Set up this private voice assistant on my computer:
+https://github.com/truce-for-all/jarvis-private
+
+Download the project, read AGENTS.md, and follow it. I'm not technical, so explain things simply and ask me before you download or install anything big.
+```
+
+A normal chat website can read the link, but it can't install anything. If you've already downloaded the project, open your AI in its folder and say: "Read AGENTS.md and set this up for me."
 
 Your AI checks your computer, looks up current models that fit, tells you the download size, tests them and installs the best one. You'll be asked before anything is downloaded or installed.
 
