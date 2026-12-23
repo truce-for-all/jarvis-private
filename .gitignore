@@ -1,0 +1,10 @@
+build/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.gguf
+*.onnx
+*.bin
+*.part
+*.log
+*.db
