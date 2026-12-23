@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict>
+<key>CFBundleName</key><string>Jarvis Private</string><key>CFBundleDisplayName</key><string>Jarvis Private</string><key>CFBundleExecutable</key><string>JarvisPrivate</string><key>CFBundleIdentifier</key><string>local.jarvis-private.app</string>
+<key>CFBundlePackageType</key><string>APPL</string><key>CFBundleShortVersionString</key><string>1.0</string><key>CFBundleVersion</key><string>1</string><key>CFBundleIconFile</key><string>icon</string><key>LSMinimumSystemVersion</key><string>14.0</string><key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Jarvis listens for "Hey Jarvis" and your requests. Your voice is understood on this computer and never saved.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>So Jarvis can find and read files you ask about.</string><key>NSDesktopFolderUsageDescription</key><string>So Jarvis can find and read files you ask about.</string><key>NSDownloadsFolderUsageDescription</key><string>So Jarvis can find and read files you ask about.</string>
+<key>NSAppleEventsUsageDescription</key><string>So the scripts you connect can control other apps.</string></dict></plist>
